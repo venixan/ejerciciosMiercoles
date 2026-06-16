@@ -57,4 +57,9 @@ while True:
         if len(estudiantes) == 0:
             print("Actualmente no hay estudiante registrados.")
         else:
-            print("--- Listado oficial ")              
+            print("--- Listado oficial ---") 
+            for x, estudiante in enumerate(estudiantes, 1):
+                print(f"{x}. {estudiante}")    
+    else:
+         print("Hasta luego!")
+         break                     
